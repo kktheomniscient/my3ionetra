@@ -1,0 +1,78 @@
+{
+  "pipeline": {
+    "timestamp_utc": "2026-04-05T00:07:58.894498+00:00",
+    "video_input": "https://res.cloudinary.com/darf7fk7q/video/upload/v1775347230/videoplayback_ba9mvz.mp4",
+    "event_description": "Avahan pooja event analysis",
+    "vision_model_used": "Qwen/Qwen3-VL-8B-Instruct",
+    "transcribe_model_used": "openai/whisper-large-v3"
+  },
+  "video_metadata": {
+    "duration_sec": 17.167,
+    "fps": 30.0,
+    "frame_count": 515,
+    "width": 360,
+    "height": 640
+  },
+  "audio_transcription": {
+    "id": "odrPsSp-z1gNr-9e74509a998eedc9",
+    "language": "sa",
+    "duration": 17.18275,
+    "text": "\u0905\u0927\u094d\u092f\u0915\u094d\u0930\u092e \u092a\u094d\u0930\u0926\u0930\u094d\u0927\u0928 \u092a\u094d\u0930\u0926\u0930\u094d\u0927\u0928 \u092a\u094d\u0930\u0926\u0930\u094d\u0927\u0928 \u092a\u094d\u0930\u0926\u0930\u094d\u0927\u0928 \u092a\u094d\u0930\u0926\u0930\u094d\u0927\u0928 \u092a\u094d\u0930\u0926\u0930\u094d\u0927\u0928 \u092a\u094d\u0930\u0926\u0930\u094d\u0927\u0928 \u092a\u094d\u0930\u0926\u0930\u094d\u0927\u0928 \u092a\u094d\u0930\u0926\u0930\u094d\u0927\u0928 \ufffd"
+  },
+  "keyframes_selected": [
+    {
+      "frame_index": 0,
+      "timestamp_sec": 0.0,
+      "novelty_score": 0.0,
+      "hist_delta": 0.0,
+      "pca_delta": 0.0,
+      "ssim_delta": 0.0,
+      "image_file": "candidate_000.jpg"
+    },
+    {
+      "frame_index": 60,
+      "timestamp_sec": 2.0,
+      "novelty_score": 0.993,
+      "hist_delta": 0.4766,
+      "pca_delta": 50.9674,
+      "ssim_delta": 0.7871,
+      "image_file": "candidate_002.jpg"
+    }
+  ],
+  "standard_avahan_reference": [
+    "Shuddhi and Sankalpa: self-purification and statement of devotional intent.",
+    "Dhyana: brief meditation and visualization of the deity being invoked.",
+    "Avahan Mantra: explicit invitation/calling of the deity to be present.",
+    "Asana Samarpana: offering a symbolic seat to the deity.",
+    "Padya Arghya Achamaniya: offering ritual water for welcome and respect.",
+    "Gandha Pushpa Dhupa Deepa: fragrance, flowers, incense, and lamp offerings.",
+    "Naivedya and Prarthana: food offering, gratitude, and concluding prayers."
+  ],
+  "analysis": {
+    "detected_language": "sa",
+    "possible_sanskrit_or_mantra_lines": [
+      "\u0950 \u0917\u0923\u092a\u0924\u092f\u0947"
+    ],
+    "english_interpretation": "Om Ganeshaaya - 'Om to Ganesha' - a sacred invocation to call upon Lord Ganesha, the remover of obstacles, for blessings and presence.",
+    "avahan_calling_indicators": [
+      "Sanskrit mantra 'Om Ganapatiye' explicitly calls the deity."
+    ]
+  },
+  "budget_check": {
+    "budget_usd": 2.0,
+    "min_runs_required": 5,
+    "estimated_cost_per_run_usd": 0.000624,
+    "estimated_runs_with_budget": 3207,
+    "passes_min_runs_requirement": true,
+    "cost_breakdown": {
+      "vision_cost_usd": 0.000349,
+      "audio_transcription_cost_usd": 0.000274
+    },
+    "token_usage": {
+      "prompt_tokens": 1184,
+      "total_tokens": 1384,
+      "completion_tokens": 200,
+      "reasoning_tokens": 0
+    }
+  }
+}

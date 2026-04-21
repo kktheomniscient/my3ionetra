@@ -1,0 +1,115 @@
+:root {
+  /* Traditional Spiritual Palette - Warm & Authentic */
+  --saffron-primary: 35, 100%, 50%; /* #FF8000 Sacred Saffron */
+  --gold-accent: 45, 100%, 51%; /* #FFD700 Divine Gold */
+  --marigold: 38, 100%, 50%; /* #FFB300 Marigold Yellow */
+  --parchment-white: #FCF8F2; /* Purity White (Warm) */
+  --deep-charcoal: #1A120B; /* Sacred Wood / Charcoal Text */
+  
+  --divine-glow: 0 10px 40px -5px hsla(var(--saffron-primary), 0.25);
+  --sacred-gradient: linear-gradient(135deg, #FF9400 0%, #FFB300 100%);
+  --white-bg: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--parchment-white); /* Warm traditional background */
+  font-family: 'DM Sans', sans-serif;
+  color: var(--deep-charcoal);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--deep-charcoal);
+}
+
+/* Authentic Sacred Components */
+.glass-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  border: 1.5px solid rgba(255, 148, 0, 0.1);
+  box-shadow: 0 10px 30px rgba(26, 18, 11, 0.05);
+  border-radius: 28px;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.glass-card:hover {
+  border-color: rgba(255, 148, 0, 0.3);
+  box-shadow: var(--divine-glow);
+}
+
+.glow-btn {
+  background: var(--sacred-gradient);
+  color: white;
+  border: none;
+  padding: 16px 32px;
+  border-radius: 16px;
+  font-weight: 800;
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  box-shadow: 0 12px 24px -6px rgba(255, 148, 0, 0.4);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.glow-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 36px -6px rgba(255, 148, 0, 0.5);
+  filter: brightness(1.05);
+}
+
+.glow-btn:active {
+  transform: scale(0.97);
+}
+
+.input-field {
+  width: 100%;
+  padding: 16px 20px;
+  border-radius: 18px;
+  border: 2px solid #E2E8F0;
+  background: white;
+  font-size: 1rem;
+  color: var(--deep-charcoal);
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.input-field:focus {
+  border-color: #FF9400;
+  box-shadow: 0 0 0 4px rgba(255, 148, 0, 0.1);
+}
+
+.label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #4A5568;
+  margin-bottom: 10px;
+  margin-left: 6px;
+}
+
+/* Custom Sacred Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FCF8F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FFB300;
+  border-radius: 10px;
+  border: 2px solid #FCF8F2;
+}

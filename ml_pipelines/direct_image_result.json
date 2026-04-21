@@ -1,0 +1,65 @@
+{
+  "detected_items": [
+    {
+      "item_name": "incense sticks",
+      "quantity_estimate": "5-10",
+      "quality_grade": "good",
+      "quality_notes": "Bundled and intact, no visible damage.",
+      "confidence": 0.95
+    },
+    {
+      "item_name": "wooden logs",
+      "quantity_estimate": "5-7",
+      "quality_grade": "good",
+      "quality_notes": "Solid, unburnt logs suitable for fire.",
+      "confidence": 0.9
+    },
+    {
+      "item_name": "sandalwood powder",
+      "quantity_estimate": "1 bag",
+      "quality_grade": "good",
+      "quality_notes": "Yellow packet with visible branding, appears sealed.",
+      "confidence": 0.85
+    },
+    {
+      "item_name": "rice",
+      "quantity_estimate": "1 bag",
+      "quality_grade": "good",
+      "quality_notes": "Yellow packet with visible branding, appears sealed.",
+      "confidence": 0.85
+    },
+    {
+      "item_name": "sandalwood paste",
+      "quantity_estimate": "1 packet",
+      "quality_grade": "good",
+      "quality_notes": "Orange packet, appears sealed and intact.",
+      "confidence": 0.8
+    },
+    {
+      "item_name": "white cloth or cloth bundle",
+      "quantity_estimate": "1",
+      "quality_grade": "average",
+      "quality_notes": "White, possibly used, partially crumpled.",
+      "confidence": 0.7
+    },
+    {
+      "item_name": "swastika symbol",
+      "quantity_estimate": "1",
+      "quality_grade": "good",
+      "quality_notes": "Clearly drawn in white and yellow powder on the floor.",
+      "confidence": 0.95
+    }
+  ],
+  "overall_puja_readiness": "partial",
+  "missing_common_items": [
+    "flowers",
+    "lamp (diya)",
+    "incense burner",
+    "prayer beads (japa mala)",
+    "sacred thread (yajnopavita)"
+  ],
+  "overall_quality_summary": "The puja setup contains essential items like incense sticks, wooden logs, and powders, but lacks common items like flowers and a lamp. The visible items are mostly in good condition, though one cloth item appears used. The setup is partially ready for puja.",
+  "source_image_input": "C:\\ganpati bappa morya\\cd616d5f-85d5-4494-8d79-7f3c3fd37086.jpg",
+  "model_used": "Qwen/Qwen3-VL-8B-Instruct",
+  "timestamp_utc": "2026-04-04T22:56:25.521698+00:00"
+}

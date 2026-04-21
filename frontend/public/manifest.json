@@ -1,0 +1,16 @@
+{
+  "name": "my3ioNetra",
+  "short_name": "my3ioNetra",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#ff9d00",
+  "description": "Experience divine temple authorized puja and spiritual services.",
+  "icons": [
+    {
+      "src": "vite.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ]
+}

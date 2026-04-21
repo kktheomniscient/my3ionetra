@@ -1,0 +1,66 @@
+{
+  "detected_items": [
+    {
+      "item_name": "incense sticks",
+      "quantity_estimate": "5-10",
+      "quality_grade": "good",
+      "quality_notes": "Bundled and intact, no visible damage.",
+      "confidence": 0.95
+    },
+    {
+      "item_name": "wooden logs",
+      "quantity_estimate": "5-7",
+      "quality_grade": "good",
+      "quality_notes": "Solid, unburnt logs suitable for fire.",
+      "confidence": 0.9
+    },
+    {
+      "item_name": "sandalwood powder",
+      "quantity_estimate": "1 bag",
+      "quality_grade": "good",
+      "quality_notes": "Yellow packet with visible branding, appears sealed.",
+      "confidence": 0.85
+    },
+    {
+      "item_name": "turmeric powder",
+      "quantity_estimate": "1 bag",
+      "quality_grade": "good",
+      "quality_notes": "Yellow packet with visible branding, appears sealed.",
+      "confidence": 0.85
+    },
+    {
+      "item_name": "rice",
+      "quantity_estimate": "1 bag",
+      "quality_grade": "good",
+      "quality_notes": "Orange packet, appears sealed and intact.",
+      "confidence": 0.8
+    },
+    {
+      "item_name": "white cloth or cloth bundle",
+      "quantity_estimate": "1",
+      "quality_grade": "average",
+      "quality_notes": "White, possibly for ritual use, appears slightly crumpled.",
+      "confidence": 0.75
+    },
+    {
+      "item_name": "swastika symbol",
+      "quantity_estimate": "1",
+      "quality_grade": "good",
+      "quality_notes": "Clearly drawn in white and yellow on the platform.",
+      "confidence": 0.95
+    }
+  ],
+  "overall_puja_readiness": "partial",
+  "missing_common_items": [
+    "flowers",
+    "lamp (diya)",
+    "coconut",
+    "betel leaves",
+    "sandalwood paste",
+    "water vessel"
+  ],
+  "overall_quality_summary": "The puja setup contains essential items like incense sticks, wooden logs, and powdered offerings, but lacks common ritual items such as flowers, lamp, and coconut. The visible items appear in good condition, though the platform shows some cracking.",
+  "source_image_url": "https://res.cloudinary.com/darf7fk7q/image/upload/v1775343635/WhatsApp_Image_2026-04-05_at_4.29.11_AM_lmbir9.jpg",
+  "model_used": "Qwen/Qwen3-VL-8B-Instruct",
+  "timestamp_utc": "2026-04-04T23:02:23.711676+00:00"
+}
